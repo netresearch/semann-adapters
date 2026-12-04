@@ -1,6 +1,6 @@
 # semann adapters
 
-> Start compatible adapters to _[semann](https://netresearch.github.io/semann/)_, your content enhancer.
+> Start compatible adapters to _[semann](https://lufox-digital.github.io/semann/)_, your content enhancer.
 
 ## Included adapter
 
@@ -41,7 +41,7 @@ new Semann(
 )
 ```
 
-For detailed explanation on how things work, checkout the [semann guide](https://github.com/netresearch/semann).
+For detailed explanation on how things work, checkout the [semann guide](https://github.com/lufox-digital/semann).
 
 ## Contribute
 
@@ -53,5 +53,5 @@ For detailed explanation on how things work, checkout the [semann guide](https:/
 
 ### Issues
 
-Please report issues to [ticket system](https://github.com/netresearch/semann-adapters/issues). 
+Please report issues to [ticket system](https://github.com/lufox-digital/semann-adapters/issues). 
 Pull requests are welcome here!
